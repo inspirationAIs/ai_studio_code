@@ -3,18 +3,60 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>달콤공방 — 수제 쿠키 아틀리에</title>
+    <title>달콤공방</title>
     <meta
       name="description"
-      content="매일 아침 프랑스산 발효 버터로 구워내는 수제 쿠키 아틀리에 달콤공방. 초코칩, 말차, 솔티드 캬라멜 시그니처 쿠키를 카카오톡 채널로 간편하게 주문하세요."
+      content="매일 아침 프랑스산 발효 버터로 구워 당일 배송하는 수제 쿠키 아틀리에 달콤공방입니다."
     />
-    <meta property="og:title" content="달콤공방 — 수제 쿠키 아틀리에" />
+
+    <!-- OpenGraph (카카오톡 · 페이스북 · 네이버 블로그 등 SNS 링크 미리보기) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:site_name" content="달콤공방" />
+    <meta property="og:title" content="달콤공방" />
     <meta
       property="og:description"
-      content="매일 아침 프랑스산 발효 버터로 구워내는 수제 쿠키 아틀리에 달콤공방의 대표 쿠키와 주문 안내."
+      content="매일 아침 프랑스산 발효 버터로 구워 당일 배송하는 수제 쿠키 아틀리에 달콤공방입니다."
     />
-    <meta property="og:type" content="website" />
+    <!-- 배포된 사이트 주소 및 대표 이미지 절대 URL (하위 경로 배포 시 레포 이름을 경로에 포함해 주세요) -->
+    <meta property="og:url" content="https://inspirationais.github.io/" />
+    <meta
+      property="og:image"
+      content="https://inspirationais.github.io/src/assets/images/hero_bakery_cookies_1797685778108.jpg"
+    />
+    <meta property="og:image:width" content="1376" />
+    <meta property="og:image:height" content="768" />
+    <meta property="og:image:alt" content="달콤공방 수제 쿠키 대표 이미지" />
+
+    <!-- Twitter / X 카드 -->
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="달콤공방" />
+    <meta
+      name="twitter:description"
+      content="매일 아침 프랑스산 발효 버터로 구워 당일 배송하는 수제 쿠키 아틀리에 달콤공방입니다."
+    />
+    <meta
+      name="twitter:image"
+      content="https://inspirationais.github.io/src/assets/images/hero_bakery_cookies_1797685778108.jpg"
+    />
+
+    <!-- 구조화 데이터 (Schema.org Bakery) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Bakery",
+        "name": "달콤공방",
+        "description": "매일 아침 프랑스산 발효 버터로 구워 당일 배송하는 수제 쿠키 아틀리에 달콤공방입니다.",
+        "telephone": "02-468-9214",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "연무장길 24, 1층",
+          "addressLocality": "성동구",
+          "addressRegion": "서울특별시",
+          "addressCountry": "KR"
+        }
+      }
+    </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -1222,7 +1264,7 @@
 
           <div class="hero-media">
             <img
-              src="/src/assets/images/hero_bakery_cookies_1797685778108.jpg"
+              src="./src/assets/images/hero_bakery_cookies_1797685778108.jpg"
               alt="달콤공방의 갓 구운 초코칩 쿠키, 말차 쿠키, 솔티드 캬라멜 쿠키가 나무 도마 위에 놓인 모습"
               referrerpolicy="no-referrer"
               data-fallback-target="heroFallback"
@@ -1258,7 +1300,7 @@
             <article class="cookie-card" data-cookie-id="chocochip" data-cookie-name="초코칩 쿠키" data-cookie-price="4200">
               <div class="cookie-media">
                 <img
-                  src="/src/assets/images/cookie_chocolate_chip_1797685776941.jpg"
+                  src="./src/assets/images/cookie_chocolate_chip_1797685776941.jpg"
                   alt="벨기에 다크 초콜릿 청크가 녹아든 달콤공방 초코칩 쿠키"
                   referrerpolicy="no-referrer"
                   data-fallback-target="fallbackChoco"
@@ -1321,7 +1363,7 @@
             <article class="cookie-card" data-cookie-id="matcha" data-cookie-name="말차 쿠키" data-cookie-price="4500">
               <div class="cookie-media">
                 <img
-                  src="/src/assets/images/cookie_matcha_1797685779390.jpg"
+                  src="./src/assets/images/cookie_matcha_1797685779390.jpg"
                   alt="화이트 초콜릿과 구운 마카다미아가 어우러진 달콤공방 말차 쿠키"
                   referrerpolicy="no-referrer"
                   data-fallback-target="fallbackMatcha"
@@ -1384,7 +1426,7 @@
             <article class="cookie-card" data-cookie-id="caramel" data-cookie-name="솔티드 캬라멜 쿠키" data-cookie-price="4600">
               <div class="cookie-media">
                 <img
-                  src="/src/assets/images/cookie_salted_caramel_1797685780332.jpg"
+                  src="./src/assets/images/cookie_salted_caramel_1797685780332.jpg"
                   alt="수제 버터 캬라멜과 구운 피칸, 게랑드 소금이 올라간 달콤공방 솔티드 캬라멜 쿠키"
                   referrerpolicy="no-referrer"
                   data-fallback-target="fallbackCaramel"
